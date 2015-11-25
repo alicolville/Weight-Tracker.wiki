@@ -24,7 +24,7 @@ There are no arguments for this shortcode.
 
 *[weightloss_weight_difference], [weightloss_weight_start], [weightloss_weight_most_recent] and [weightloss_weight_difference_from_target]*
 
-These tags are all self explanatory and can be embedded amongst more that one page / post on your site. Below is an example of their output when all placed on one page.
+These tags are all self explanatory and can be embedded on one or more pages / posts. Below is an example of their output when all are placed on one page.
 
 ![](https://www.yeken.uk/github-wiki-images/core-text-shortcodes.png)
 
