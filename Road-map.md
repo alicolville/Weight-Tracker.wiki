@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-*3.1*
+**3.1**
 
 Features to be confirmed
 
