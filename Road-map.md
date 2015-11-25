@@ -2,7 +2,7 @@ Below gives you an idea of future releases and their features:
 
 **3.1**
 
-Features to be confirmed
+1. Features to be confirmed
 
 **Ideas in the pipeline**
 
