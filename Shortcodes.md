@@ -28,3 +28,23 @@ These tags are all self explanatory and can be embedded on one or more pages / p
 
 ![](https://www.yeken.uk/github-wiki-images/core-text-shortcodes.png)
 
+**Pro Shortcodes**
+
+The Pro version comes with two additional Shortcodes:
+
+[weight-loss-tracker-chart] - Displays a chart
+[weight-loss-tracker-form] - Displays a form
+
+*[weight-loss-tracker-chart]*
+
+You can now place a Weight Loss Tracker chart anywhere on your site by placing this shortcode. It also has several arguments that can be used to override the defaults specified in the Admin setting page. The following is an example with all the arguments specified:
+
+[weight-loss-tracker-chart user-id="1" max-data-points="5" type="line" weight-line-color="#000000" weight-fill-color="#CCCCCC" weight-target-color="red" show-gridlines="false" bezier="false"]
+
+As you can see, each argument is self explanatory and also optional. If none are specified, it will use the defaults specified in the admin page and display data for the current user. The only attribute to explain is "user-id". If it isn't specified, it will display data for the current logged in user. However, say you wish to display data for a given member to all visitors simply get the ID of that user and specify it with "user-id". 
+
+The above shortcode gave the following chart:
+
+![](https://www.yeken.uk/github-wiki-images/shortcode-chart.png)
+
+
