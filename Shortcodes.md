@@ -6,8 +6,8 @@ Simply place this within the content of a Page or Post. When saved, the public w
 
 **Core Shortcodes**
 
-[weight-loss-tracker] - main Weight Loss Tracker interface
-[weightloss_weight_difference] - total weight lost by the logged in member
-[weightloss_weight_start] - start weight of the logged in member
-[weightloss_weight_most_recent] - end weight of the logged in member
-[weightloss_weight_difference_from_target] - difference from target
+* [weight-loss-tracker] - main Weight Loss Tracker interface
+* [weightloss_weight_difference] - total weight lost by the logged in member
+* [weightloss_weight_start] - start weight of the logged in member
+* [weightloss_weight_most_recent] - end weight of the logged in member
+* [weightloss_weight_difference_from_target] - difference from target
