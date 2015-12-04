@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-**3.1**
+**3.1 (release date: early 2016)**
 
 1. Allow user's to specify their height and then display their recommended daily calorie intake.
 2. Add a shortcode for displaying data table (Pro only)
