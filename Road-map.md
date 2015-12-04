@@ -3,7 +3,10 @@ Below gives you an idea of future releases and their features:
 **3.1**
 
 1. Allow user's to specify their height and then display their recommended daily calorie intake.
-2. TBC
+2. Add a shortcode for displaying data table (Pro only)
+3. Improve jQuery loading of tabs. Hide tabs until jQuery has rendered them correctly (this will stop the unstyled tabs appearing)
+4. New config setting to allow an admin to specify how many weight entries are needed before the graph is shown.
+5. In the event a user isn't logged in, allow admins to display relevant messages in widgets. Currently they are just hidden (Pro only)
 
 **Ideas in the pipeline**
 
