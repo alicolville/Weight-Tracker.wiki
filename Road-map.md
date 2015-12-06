@@ -12,6 +12,7 @@ Below gives you an idea of future releases and their features:
 **Potential to be part of a major release if enough interest:**
 
 1. Support Measurements (not just weight). Suggested measurements would be of Bust/Chest, Waist, Navel, Hips, Buttocks, Right and Left Thighs, Right and Left Biceps, and Calves. These would then be displayed in data tables and on the chart.
+
 **Ideas in the pipeline**
 
 * Allow admin to edit user entries
