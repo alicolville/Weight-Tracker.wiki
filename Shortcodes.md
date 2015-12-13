@@ -20,7 +20,9 @@ This is the main shortcode for the plugin. For core, without this shortcode the 
 
 ![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-three-tabs.png)
 
-There are no arguments for this shortcode.
+There is only one argument for this shortcode (as of 3.1) "min-chart-points". This specifies how many weight entries must be present before the chart is displayed. By default, it is set to 2.
+
+[weight-loss-tracker min-chart-points=5]
 
 ### [weightloss_weight_difference], [weightloss_weight_start], [weightloss_weight_most_recent] and [weightloss_weight_difference_from_target]
 
