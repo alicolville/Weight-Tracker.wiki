@@ -71,3 +71,17 @@ Target form:
 Output:
 
 ![](https://www.yeken.uk/github-wiki-images/shortcode-form-target.png)
+
+### [weight-loss-tracker-table] (as of version 3.1)
+
+This shortcode allows you to display a data table for a given user. It's default will display the data for the current user logged in:
+
+[weight-loss-tracker-table]
+
+If you would like to display a table for a given user then use the following syntax:
+
+[weight-loss-tracker-form user-id="5"]
+
+Output:
+
+![](https://www.yeken.uk/github-wiki-images/shortcode-table.png)
