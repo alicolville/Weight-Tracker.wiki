@@ -9,6 +9,10 @@ Below gives you an idea of future releases and their features:
 5. Clear Target. Allow users to clear their target.
 6. Add updated Dutch translations.
 
+**3.2 (Draft outline)**
+
+1. Potentially swap out Chart.js for Google Charts. Google Charts is better supported plus supports multiple Y axes. Multiple axes will be required for plotting other measurements like height, waist size etc.
+
 **4.0 (Draft outline)**
 
 1. Allow user's to specify their height and then display their recommended daily calorie intake. Perhaps display their BMI.
