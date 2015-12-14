@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-**3.1 (release date: early 2016)**
+**3.1 (release date: 21st December 2015)**
 
 1. Add a shortcode for displaying data table (Pro only)
 2. Improve jQuery loading of tabs. Hide tabs until jQuery has rendered them correctly (this will stop the unstyled tabs appearing)
