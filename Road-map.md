@@ -2,7 +2,7 @@ Below gives you an idea of future releases and their features:
 
 **3.2 (January 2016)**
 
-1. Swap out Chart.js for Google Charts. Google Charts is better supported plus supports multiple Y axes. Multiple axes will be required for plotting other measurements like height, waist size etc.
+1. Upgrade Chart.js to use their new version 2.0.
 
 **4.0 (Draft outline)**
 
