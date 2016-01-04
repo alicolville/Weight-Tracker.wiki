@@ -1,13 +1,10 @@
 Below gives you an idea of future releases and their features:
 
-**3.2 (January 2016)**
+**4.0 (Draft outline) - early 2016**
 
 1. Upgrade Chart.js to use their new version 2.0.
-
-**4.0 (Draft outline)**
-
-1. Allow user's to specify their height and then display their recommended daily calorie intake. Perhaps display their BMI.
-2. Support Measurements (not just weight). Suggested measurements would be of Bust/Chest, Waist, Navel, Hips, Buttocks, Right and Left Thighs, Right and Left Biceps, and Calves. These would then be displayed in data tables and on the chart.
+2. Allow user's to specify their height and then display their recommended daily calorie intake. Perhaps display their BMI.
+3. Support Measurements (not just weight). Suggested measurements would be of Bust/Chest, Waist, Navel, Hips, Buttocks, Right and Left Thighs, Right and Left Biceps, and Calves. These would then be displayed in data tables and on the chart.
 
 **4.1 (Draft outline)**
 
