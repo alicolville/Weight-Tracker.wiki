@@ -8,6 +8,11 @@ Below gives you an idea of future releases and their features:
 
 **4.1 (Draft outline)**
 
+1. Display percentage lost / gained for each weight entry in User Data section of admin panel.
+2. A new shortcode to display a Leaderboard of users that have lost the most weight
+
+**4.2 (Draft outline)**
+
 1. Allow users to upload photos of their progress.
 
 **Ideas in the pipeline**
