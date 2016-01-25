@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-**4.0 (Draft outline) - early 2016**
+**4.0 (Draft outline) - early to mid 2016**
 
 1. Upgrade Chart.js to use their new version 2.0.
 2. Allow user's to specify their height and then display their recommended daily calorie intake. Perhaps display their BMI. Can be disabled by Admin.
