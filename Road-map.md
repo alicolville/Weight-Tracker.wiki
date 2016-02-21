@@ -14,7 +14,8 @@ Below gives you an idea of future releases and their features:
 
 **4.2 (Draft outline)**
 
-1. Allow users to upload photos of their progress.
+1. BuddyPress integration?
+2. Allow users to upload photos of their progress.
 
 **Ideas in the pipeline**
 
