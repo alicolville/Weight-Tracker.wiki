@@ -19,6 +19,7 @@ Below gives you an idea of future releases and their features:
 
 **Ideas in the pipeline**
 
+* Limit date entries to the previous or current day
 * Allow admin to edit user entries
 * Allow admin to send notes to user
 * Integrate new WordPress translate software
