@@ -23,3 +23,7 @@ Below gives you an idea of future releases and their features:
 * Allow admin to edit user entries
 * Allow admin to send notes to user
 * Integrate new WordPress translate software
+
+**Add a new language?**
+
+Want to add another language? Please read this guide: https://www.yeken.uk/adding-new-language-weight-loss-tracker/
