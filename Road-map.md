@@ -10,15 +10,17 @@ Below gives you an idea of future releases and their features:
 
 1. Display percentage lost / gained for each weight entry in User Data section of admin panel.
 2. A new shortcode to display a Leaderboard of users that have lost the most weight
-3. CSV and / or Json Export
+3. Add a shortcode (maybe a widget) with supporting cron job to calculate the total weight lost by the community.
+4. CSV and / or Json Export
 
 **4.2 (Draft outline)**
 
-1. BuddyPress integration?
-2. Allow users to upload photos of their progress.
+1. Allow users to upload photos of their progress.
 
 **Ideas in the pipeline**
 
+* Add a shortcode with supporting cron job to add up all weights entered and display.
+* BuddyPress integration?
 * Limit date entries to the previous or current day
 * Allow admin to edit user entries
 * Allow admin to send notes to user
