@@ -13,6 +13,7 @@ Simply place this within the content of a Page or Post. When saved, the public w
 * [weightloss_weight_start] - start weight of the logged in member
 * [weightloss_weight_most_recent] - end weight of the logged in member
 * [weightloss_weight_difference_from_target] - difference from target
+* [weightloss_target_weight] - display a user's target weight
 
 ### [weight-loss-tracker]
 
