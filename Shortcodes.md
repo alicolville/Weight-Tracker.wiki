@@ -84,7 +84,7 @@ This shortcode allows you to display a data table for a given user. It's default
 
 If you would like to display a table for a given user then use the following syntax:
 
-[weight-loss-tracker-form user-id="5"]
+[weight-loss-tracker-table user-id="5"]
 
 Output:
 
