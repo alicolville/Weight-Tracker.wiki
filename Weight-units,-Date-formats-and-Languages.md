@@ -8,6 +8,13 @@ The plugin currently supports:
 * Imperial: Pounds only
 * Metric: Kg
 
+**Measurement units**
+
+The plugin currently supports:
+
+* Imperial: Inches
+* Metric: Cm
+
 **Date formats**
 
 The plugin currently supports:
