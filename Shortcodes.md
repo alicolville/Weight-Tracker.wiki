@@ -89,3 +89,20 @@ If you would like to display a table for a given user then use the following syn
 Output:
 
 ![](https://www.yeken.uk/github-wiki-images/shortcode-table.png)
+
+### [weight-loss-tracker-most-recent-bmi]
+
+As of version 4.0, you are now able to add the following shortcode to display a user's latest BMI:
+
+[weight-loss-tracker-most-recent-bmi]
+
+The shortcode has one argument "display" - this controls the output e.g.
+
+[weight-loss-tracker-most-recent-bmi display="label"] 
+
+The argument has the following options:
+* display="index" [Default] - Renders the numerical value of the person's BMI.
+* display="label" - displays the readable BMI label e.g. Healthy, Overweight, etc.
+* display="both" - displays both the label and numerical value.
+
+
