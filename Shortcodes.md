@@ -48,7 +48,7 @@ As you can see, each argument is self explanatory and also optional. If none are
 
 The above shortcode gave the following chart:
 
-![](https://www.yeken.uk/github-wiki-images/shortcode-chart.png)
+![](https://www.yeken.uk/github-wiki-images/shortcode-chart.png?v=4)
 
 ### [weight-loss-tracker-form]
 
