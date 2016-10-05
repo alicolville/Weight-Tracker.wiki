@@ -96,13 +96,14 @@ As of version 4.0, you are now able to add the following shortcode to display a 
 
 [weight-loss-tracker-most-recent-bmi]
 
-The shortcode has one argument "display" - this controls the output e.g.
+The shortcode has two arguments "display" and "no-height-text" - both of which are optional and control the shortcode's output e.g.
 
-[weight-loss-tracker-most-recent-bmi display="label"] 
+[weight-loss-tracker-most-recent-bmi display="label" no-height-text="Before calculating your BMI, you must enter your height"] 
 
-The argument has the following options:
+The "display" argument has the following options:
 * display="index" [Default] - Renders the numerical value of the person's BMI.
 * display="label" - displays the readable BMI label e.g. Healthy, Overweight, etc.
 * display="both" - displays both the label and numerical value.
 
+The "no-height-text" allows you to specify the message that is displayed to the user when they haven't entered their height.
 
