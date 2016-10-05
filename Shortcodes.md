@@ -19,7 +19,7 @@ Simply place this within the content of a Page or Post. When saved, the public w
 
 This is the main shortcode for the plugin. For core, without this shortcode the plugin will serve no purpose. If you have Pro, you can use a combination of Pro shortcodes to rebuild parts of this one. However, this shortcode will display the graph, target form, weight form and data table. If you have the Pro version, you will also see the User Preference tab and advanced data tables. The chart display, target forms, use of tabs, etc can all be modified via the main settings page. The image below shows the shortcode in tab mode with Pro enabled:
 
-![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-three-tabs.png)
+![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-three-tabs.png?v=4)
 
 There is only one argument for this shortcode (as of 3.1) "min-chart-points". This specifies how many weight entries must be present before the chart is displayed. By default, it is set to 2.
 
