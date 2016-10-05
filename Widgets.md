@@ -10,7 +10,7 @@ Each option is self explanatory, the colours and settings for the chart are deri
 
 The widget / chart will not be displayed if no weight data was found.
 
-![](https://www.yeken.uk/github-wiki-images/widget-chart-output.png)
+![](https://www.yeken.uk/github-wiki-images/widget-chart-output.png?v=4)
 
 ## Form
 
