@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-**4.1 (Draft outline)**
+**4.1 (Draft outline) - Approx late Nov 2016**
 
 1. A new shortcode to display a Leaderboard of users that have lost the most weight
 2. Add a shortcode (maybe a widget) with supporting cron job to calculate the total weight lost by the community.
