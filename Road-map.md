@@ -12,6 +12,8 @@ Below gives you an idea of future releases and their features:
 
 **Ideas in the pipeline**
 
+* Display a CONGRATULATIONS text if a user managed to lose weight 2 consecutive times
+* Display a WARNING text if a user gain weight instead of losing weight (before this he lost weight but after inputting a new weight, he actually gain weight).
 * Shortcode for entering height and / or user preferences
 * Add a shortcode with supporting cron job to add up all weights entered and display.
 * BuddyPress integration?
