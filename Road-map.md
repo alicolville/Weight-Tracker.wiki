@@ -5,6 +5,7 @@ Below gives you an idea of future releases and their features:
 1. A new shortcode to display a Leaderboard of users that have lost the most weight
 2. Add a shortcode (maybe a widget) with supporting cron job to calculate the total weight lost by the community.
 3. CSV and / or Json Export
+4. Display BMI on graph points
 
 **4.2 (Draft outline)**
 
