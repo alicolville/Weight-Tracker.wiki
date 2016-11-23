@@ -1,0 +1,6 @@
+The following WordPress plugins cause the Weight Loss Tracker to stop working as intended:
+
+* General caching plugins can cause issues with data not being refreshed as expected.
+* JavaScript compression / optimisation plugins can cause unexpected issues.
+* [Async JavaScript](https://wordpress.org/plugins/async-javascript/) - (Version reported: 1.16.10.25)
+* [Frontend Editor](https://wordpress.org/plugins/wp-front-end-editor/) - (Version [reported](https://wordpress.org/support/topic/conflict-with-json-based-rest-api-for-wordpress/#post-8472752) 2.2.1 alongside WP REST API)
