@@ -13,6 +13,7 @@ Below gives you an idea of future releases and their features:
 
 **Ideas in the pipeline**
 
+* User cards. Display profile photos, username, start weight, recent weight, etc.
 * Display a CONGRATULATIONS text if a user managed to lose weight 2 consecutive times
 * Display a WARNING text if a user gain weight instead of losing weight (before this he lost weight but after inputting a new weight, he actually gain weight).
 * Toggle between percentage weight lost and the actual weight in tables.
