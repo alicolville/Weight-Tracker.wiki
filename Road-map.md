@@ -13,6 +13,11 @@ Below gives you an idea of future releases and their features:
 
 **Ideas in the pipeline**
 
+* Shortcodes for different messages. For example a Shortcode for the message, that the user have to insert his target weight. Or a Shortcode that the user doesn’t have entered his weight today and should do that. Of course this message should be customisable and it should be possible to insert own CSS. Basically just HTML fields that are shown if a specific condition is met within your plugin.
+* Option to display empty chart
+* Inline edit of user data in tables.
+* Add a redirect URL to [weight-loss-tracker-form]. When the form is completed redirect them to a given page (e.g. where chart shortcode is placed)
+* AJAX front end for users (e.g. enter a new weight and instantly see the difference).
 * User cards. Display profile photos, username, start weight, recent weight, etc.
 * Display a CONGRATULATIONS text if a user managed to lose weight 2 consecutive times
 * Display a WARNING text if a user gain weight instead of losing weight (before this he lost weight but after inputting a new weight, he actually gain weight).
