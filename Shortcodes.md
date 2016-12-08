@@ -143,4 +143,4 @@ A shortcode that displays a league table of Weight Loss Tracker users and their 
 
 [weight-loss-tracker-league-table display="number" losers_only="false"]
 
-![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-league-table.png)
+![](https://www.yeken.uk/github-wiki-images/wlt-league-table.png)
