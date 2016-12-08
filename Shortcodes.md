@@ -119,4 +119,28 @@ This shortcode displays the total lost or gained by the community and has the th
 
 Below is an example output from the shortcode.
 
+[weight-loss-tracker-total-lost]
+
 ![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-total-lost.png)
+
+### [weight-loss-tracker-league-table]
+
+A shortcode that displays a league table of Weight Loss Tracker users and their gain / lost and has the following arguments:
+
+"display". By default the shortcode displays the words "Gained" and "Lost" in front of the weight value. The default also strips out the negative symbol when required. If you prefer to remove the text, but keep the negative symbol and only have the weight itself, set the display argument to "number" e.g. display="number". By default it will be set to "number".
+
+"invert". By default the shortcode displays total community weight lost in negative numbers. For example, say the community lost 140Kg between them, the shortcode would actually show -140Kg. If the community has gained 140Kg between them then it will display 140Kg. Some people prefer to inverse this logic - if you wish to, set the argument "invert" to true e.g. 	invert="true"
+
+"force-to-kg" - if set to true, override global and user settings and display in Kg.
+
+"number_to_show" - maximum number of records to show in table (defaul is 10).
+
+"losers_only" - if set to "true" (Default is false) only people that have lost weight will be in the table.
+
+"ignore_cache" - by default the shortcode only looks in the database every 15 mins for the latest stats (reduces load on your database). If you wish to have instant stats, then set this argument to "true" (not recommended) e.g. ignore_cache="true"
+
+"order" - Sort the table by weight lost / gained. "asc" = most lost first to least. "desc" least lost to most. e.g. order="desc"
+
+[weight-loss-tracker-league-table display="number" losers_only="false"]
+
+![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-league-table.png)
