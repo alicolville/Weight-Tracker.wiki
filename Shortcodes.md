@@ -106,3 +106,17 @@ The "display" argument has the following options:
 * display="both" - displays both the label and numerical value.
 
 The "no-height-text" allows you to specify the message that is displayed to the user when they haven't entered their height.
+
+### [weight-loss-tracker-total-lost]  
+
+This shortcode displays the total lost or gained by the community and has the three arguments:
+
+"display". By default the shortcode displays the words "Gained" and "Lost" in front of the weight value. The default also strips out the negative symbol when required. If you prefer to remove the text, but keep the negative symbol and only have the weight itself, set the display argument to "number" e.g. display="number"
+
+"invert". By default the shortcode displays total community weight lost in negative numbers. For example, say the community lost 140Kg between them, the shortcode would actually show -140Kg. If the community has gained 140Kg between them then it will display 140Kg. Some people prefer to inverse this logic - if you wish to, set the argument "invert" to true e.g. 	invert="true"
+
+"force-to-kg" - if set to true, override global and user settings and display in Kg.
+
+Below is an example output from the shortcode.
+
+![](https://www.yeken.uk/github-wiki-images/weight-loss-tracker-total-lost.png)
