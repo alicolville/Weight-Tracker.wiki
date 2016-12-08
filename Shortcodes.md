@@ -44,7 +44,7 @@ You can now place a Weight Loss Tracker chart anywhere on your site by placing t
 
 [weight-loss-tracker-chart user-id="1" max-data-points="5" type="line" weight-line-color="#000000" weight-fill-color="#CCCCCC" weight-target-color="red" show-gridlines="false" bezier="false" exclude-measurements="false"]
 
-As you can see, each argument is self explanatory and also optional. If none are specified, it will use the defaults specified in the admin page and display data for the current user. The only attribute to explain is "user-id". If it isn't specified, it will display data for the current logged in user. However, say you wish to display data for a given member to all visitors simply get the ID of that user and specify it with "user-id". 
+As you can see, each argument is self explanatory and also optional. If none are specified, it will use the defaults specified in the admin page and display data for the current user. The only attribute to explain is "user-id". If it isn't specified, it will display data for the current logged in user. However, say you wish to display data for a given member to all visitors simply get the ID of that user and specify it with "user-id".
 
 The above shortcode gave the following chart:
 
@@ -75,7 +75,7 @@ Output:
 
 ![](https://www.yeken.uk/github-wiki-images/shortcode-form-target.png)
 
-### [weight-loss-tracker-table] 
+### [weight-loss-tracker-table]
 (as of version 3.1)
 
 This shortcode allows you to display a data table for a given user. It's default will display the data for the current user logged in:
@@ -98,7 +98,7 @@ As of version 4.0, you are now able to add the following shortcode to display a 
 
 The shortcode has two arguments "display" and "no-height-text" - both of which are optional and control the shortcode's output e.g.
 
-[weight-loss-tracker-most-recent-bmi display="label" no-height-text="Before calculating your BMI, you must enter your height"] 
+[weight-loss-tracker-most-recent-bmi display="label" no-height-text="Before calculating your BMI, you must enter your height"]
 
 The "display" argument has the following options:
 * display="index" [Default] - Renders the numerical value of the person's BMI.
@@ -106,4 +106,3 @@ The "display" argument has the following options:
 * display="both" - displays both the label and numerical value.
 
 The "no-height-text" allows you to specify the message that is displayed to the user when they haven't entered their height.
-
