@@ -1,6 +1,6 @@
 Below gives you an idea of future releases and their features:
 
-**4.1.**
+**4.1.* **
 
 - Various improvements to existing features / bug fixes.
 
