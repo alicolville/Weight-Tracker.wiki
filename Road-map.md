@@ -1,5 +1,9 @@
 Below gives you an idea of future releases and their features:
 
+**4.1.**
+
+- Various improvements to existing features / bug fixes.
+
 **4.2 (Draft outline) - Approx early 2017**
 
 1. Create a shortcode / widget to display a progress bar of a person's progress towards their target weight. (Thanks @ Lukas)
@@ -10,6 +14,7 @@ Below gives you an idea of future releases and their features:
 6. Display a WARNING text if a user gain weight instead of losing weight (before this he lost weight but after inputting a new weight, he actually gain weight).
 7. Toggle between percentage weight lost and the actual weight in tables.
 8. Shortcodes for different messages. For example a Shortcode for the message, that the user have to insert his target weight. Or a Shortcode that the user doesn’t have entered his weight today and should do that. Of course this message should be customisable and it should be possible to insert own CSS. Basically just HTML fields that are shown if a specific condition is met within your plugin.
+9. Support email notifications when a new entry is added.
 
 **4.2 (Draft outline)**
 
