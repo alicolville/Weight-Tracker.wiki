@@ -2,7 +2,10 @@ Below gives you an idea of future releases and their features:
 
 **4.1.x**
 
-- Various improvements to existing features / bug fixes.
+Various improvements to existing features / bug fixes:
+* Bug fixes reported by Rodrigo.
+* Add Norwegian translations.
+* Allow date picker elements to be translatable. 
 
 **4.2 (Draft outline) - Approx early 2017**
 
