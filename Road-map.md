@@ -16,7 +16,11 @@ Various improvements to existing features / bug fixes.
 8. Shortcodes for different messages. For example a Shortcode for the message, that the user have to insert his target weight. Or a Shortcode that the user doesn’t have entered his weight today and should do that. Of course this message should be customisable and it should be possible to insert own CSS. Basically just HTML fields that are shown if a specific condition is met within your plugin.
 9. Support email notifications when a new entry is added.
 
-**4.2 (Draft outline)**
+**4.* (Draft outline)**
+
+* Improve Admin views of user data. Allow them to view a person's chart.
+
+**4.* (Draft outline)**
 
 1. Allow users to upload photos of their progress.
 2. CSV and / or Json Export
