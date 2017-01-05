@@ -6,6 +6,7 @@ Various improvements to existing features / bug fixes:
 
 * Add percentage to League table (as per https://wordpress.org/support/topic/shortcode-474/)
 * Add Danish translations for Datepicker (as per https://wordpress.org/support/topic/change-language-in-dateapicker/)
+* Remove the word "pretty" from graph message.
 
 **4.2 (Draft outline) - Approx early 2017**
 
