@@ -137,6 +137,8 @@ A shortcode that displays a league table of Weight Loss Tracker users and their 
 
 "losers_only" - if set to "true" (Default is false) only people that have lost weight will be in the table.
 
+"show_percentage" - if set to "true" (default) then the % lost / gained column is included in the table.
+
 "ignore_cache" - by default the shortcode only looks in the database every 15 mins for the latest stats (reduces load on your database). If you wish to have instant stats, then set this argument to "true" (not recommended) e.g. ignore_cache="true"
 
 "order" - Sort the table by weight lost / gained. "asc" = most lost first to least. "desc" least lost to most. e.g. order="desc"
