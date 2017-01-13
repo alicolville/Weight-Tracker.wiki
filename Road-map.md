@@ -2,11 +2,7 @@ Below gives you an idea of future releases and their features:
 
 **4.1.x**
 
-Various improvements to existing features / bug fixes:
-
-* Add percentage to League table (as per https://wordpress.org/support/topic/shortcode-474/)
-* Add Danish translations for Datepicker (as per https://wordpress.org/support/topic/change-language-in-dateapicker/)
-* Remove the word "pretty" from graph message.
+Various improvements to existing features / bug fixes.
 
 **4.2 (Draft outline) - Approx early 2017**
 
