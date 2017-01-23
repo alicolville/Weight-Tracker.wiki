@@ -18,7 +18,10 @@ Various improvements to existing features / bug fixes.
 
 **4.* (Draft outline)**
 
+[To be thought out more]
+
 * Improve Admin views of user data. Allow them to view a person's chart.
+* Expand on email notifications.
 
 **4.* (Draft outline)**
 
