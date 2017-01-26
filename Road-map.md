@@ -16,6 +16,7 @@ Various improvements to existing features / bug fixes.
 8. Shortcodes for different messages. For example a Shortcode for the message, that the user have to insert his target weight. Or a Shortcode that the user doesn’t have entered his weight today and should do that. Of course this message should be customisable and it should be possible to insert own CSS. Basically just HTML fields that are shown if a specific condition is met within your plugin.
 9. Support email notifications when a new entry is added.
 10. Record license activation.
+11. Hide 2nd Target form on [weight-loss-tracker] shortcode.
 
 **4.* (Draft outline)**
 
