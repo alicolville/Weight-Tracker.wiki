@@ -17,6 +17,7 @@ Various improvements to existing features / bug fixes.
 9. Support email notifications when a new entry is added.
 10. Record license activation.
 11. Hide Target forms on [weight-loss-tracker] shortcode.
+12. Add a "Add Weight" button above chart in main shortcode.
 
 **4.* (Draft outline)**
 
