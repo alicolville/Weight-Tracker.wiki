@@ -26,6 +26,7 @@ Various improvements to existing features / bug fixes.
 * Add additional options for Percentages (https://wordpress.org/support/topic/percentages-with-decimals / https://wordpress.org/support/topic/percentage-is-not-equal-to-weight-difference/)
 * Improve Admin views of user data. Allow them to view a person's chart.
 * Expand on email notifications.
+* Add TinyMCE icon to insert shortcodes.
 
 **4.* (Draft outline)**
 
