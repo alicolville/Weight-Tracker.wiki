@@ -4,7 +4,7 @@ Below gives you an idea of future releases and their features:
 
 Various improvements to existing features / bug fixes.
 
-**4.2 - March 2017**
+**4.2 - March / April 2017**
 
 1. Create a shortcode / widget to display a progress bar of a person's progress towards their target weight. (Thanks @ Lukas)
 2. Option to display empty chart.
