@@ -1,10 +1,7 @@
 Welcome,
 
-Thank you for showing interest in my [Weight Loss Tracker Wordpress plugin](https://wordpress.org/plugins/weight-loss-tracker/). This wiki is here to help you use it to its full potential. Please use the menu on the right to navigate the documentation.
+Thank you for showing interest in my [Weight Loss Tracker Wordpress plugin](https://wordpress.org/plugins/weight-loss-tracker/). This wiki is here to help you use it to its full potential.
 
-If you have any suggestions, bugs, feedback or donations then please drop me an email:
+For further help please visit:
 
-email@yeken.uk
-
-Paypal Donate: email@YeKen.uk
-
+https://weight.yeken.uk
